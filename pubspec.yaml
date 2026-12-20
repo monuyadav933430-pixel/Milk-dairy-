@@ -1,4 +1,3 @@
-
 name: milk_dairy
 description: Milk Dairy ordering app for Mananpur
 publish_to: 'none'
@@ -22,4 +21,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  
