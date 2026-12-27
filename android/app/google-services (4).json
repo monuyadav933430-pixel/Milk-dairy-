@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493362475682",
+    "project_id": "mananpur-milk-dairy",
+    "storage_bucket": "mananpur-milk-dairy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493362475682:android:67125f8174382767679dfb",
+        "android_client_info": {
+          "package_name": "com.mananpur.milkdairy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVxkRFV56-MolJasKSo8FqBHf9_ZJF7eE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
